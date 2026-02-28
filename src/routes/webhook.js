@@ -21,7 +21,7 @@ router.post('/', (req, res) => {
   res.sendStatus(200);
 
   const body = req.body;
-  if (body.object !== 'instagram') return;
+  if (body.object !== 'instagram' && body.object !== 'page') return;
 
   for (const entry of body.entry || []) {
     for (const event of entry.messaging || []) {
